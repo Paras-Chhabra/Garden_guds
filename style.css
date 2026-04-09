@@ -502,13 +502,24 @@ a {
   }
 
   .bottom-strip {
-    flex-direction: column;
+    flex-direction: column !important;
     align-items: center;
     gap: 2rem;
+    padding: 3rem 5% !important;
   }
 
   .promo-box {
     width: 100%;
+    margin-right: 0 !important;
+    text-align: center;
+  }
+
+  .consultation-images {
+    transform: scale(0.85);
+    transform-origin: center;
+    margin-top: 1rem;
+    width: 100% !important;
+    justify-content: center !important;
   }
 }
 
@@ -516,5 +527,15 @@ a {
   .cart-sidebar {
     width: 100%;
     right: -100%;
+  }
+
+  .hero-main-img {
+    width: 100%;
+  }
+
+  .consultation-images {
+    transform: scale(0.55);
+    min-height: 200px !important;
+    margin-left: -50px;
   }
 }
