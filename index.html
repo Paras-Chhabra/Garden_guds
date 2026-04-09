@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GardenGuds | Beautiful Landscapes</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+    <div class="left-decor">
+        <div class="logo-leaf">
+            <i data-feather="feather" style="color: #1a2522; width: 20px;"></i>
+        </div>
+    </div>
+
+    <!-- Top Left Brand Badge -->
+    <div
+        style="position: absolute; top: 2.5rem; left: 3%; z-index: 50; font-family: var(--font-serif); font-size: 1.6rem; color: var(--bg-main); font-weight: bold; letter-spacing: 1px;">
+        GardenGuds.
+    </div>
+
+    <!-- Shopping Cart Overlay -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2 class="serif-text">Your Cart</h2>
+            <button class="close-cart" id="close-cart">
+                <i data-feather="x"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items-container">
+            <!-- Items injected by JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <span id="cart-total">₹0.00</span>
+            </div>
+            <button class="btn-solid" style="width: 100%;">Checkout</button>
+        </div>
+    </div>
+
+    <div class="page-container">
+        <!-- Navigation -->
+        <header class="header">
+            <nav class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About us</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+                <a href="#" id="cart-btn" style="display: flex; align-items: center; gap: 5px;">
+                    <i data-feather="shopping-cart"></i>
+                    <span id="cart-count"
+                        style="background: var(--green-dark); color: white; border-radius: 50%; padding: 2px 6px; font-size: 0.8rem;">0</span>
+                </a>
+            </nav>
+        </header>
+
+        <!-- Home Main Layout -->
+        <main class="home-layout">
+            <!-- Updated Image to use arch styling -->
+            <img src="images/linh-le-Ebwp2-6BG8E-unsplash.jpg" alt="Botanical Design" class="hero-main-img arch-img-lg"
+                onerror="this.src='images/8802988.jpg'">
+
+            <div class="hero-content">
+                <h1>Modern gardens and plants for your home</h1>
+                <p>Expert landscape design, dedicated lawn care, and stunning installations combining aesthetics,
+                    functionality, and sustainability.</p>
+                <a href="about.html" class="btn-solid">read more</a>
+            </div>
+
+            <aside class="right-sidebar">
+                <div class="sidebar-header">Our Services</div>
+                <a href="services.html" class="sidebar-item">Landscape Design</a>
+                <a href="services.html" class="sidebar-item">Lawn Care</a>
+                <a href="services.html" class="sidebar-item">Hardscaping</a>
+            </aside>
+        </main>
+
+        <section class="bottom-strip">
+            <div class="promo-box">
+                <h3 class="serif-text">Free Consultation</h3>
+                <p>Get expert advice for your outdoor space. Discover the perfect layout tailored to your home and
+                    lifestyle.</p>
+            </div>
+
+            <div class="small-arches">
+                <img src="images/plantsss.webp" alt="Plant 1" class="arch-img-sm">
+                <img src="images/7665646.jpg" alt="Plant 2" class="arch-img-sm">
+                <img src="images/huy-phan-dM317CbttyY-unsplash.jpg" alt="Plant 3" class="arch-img-sm">
+            </div>
+
+            <div class="contact-corner">
+                <p>Contact Us</p>
+                <p>(555) 123-4567</p>
+                <p>@gardenguds</p>
+            </div>
+        </section>
+
+        <!-- Dynamic Shop Section -->
+        <section class="shop-section">
+            <h2 class="serif-text section-title"
+                style="text-align: center; font-size: 3rem; margin: 4rem 0 2rem; color: var(--green-dark);">Shop Our
+                Plants</h2>
+            <div class="products-grid">
+
+                <div class="product-card">
+                    <img src="images/sarah-dorweiler-x2Tmfd1-SgA-unsplash.jpg" alt="Monstera Deliciosa">
+                    <h3>Monstera Deliciosa</h3>
+                    <p class="product-price">₹4500.00</p>
+                    <button class="btn-outline add-to-cart" data-id="1" data-name="Monstera Deliciosa" data-price="4500"
+                        data-image="images/sarah-dorweiler-x2Tmfd1-SgA-unsplash.jpg">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/annie-spratt-uz92LQEQioA-unsplash.jpg" alt="Fiddle Leaf Fig">
+                    <h3>Fiddle Leaf Fig</h3>
+                    <p class="product-price">₹6500.00</p>
+                    <button class="btn-outline add-to-cart" data-id="2" data-name="Fiddle Leaf Fig" data-price="6500"
+                        data-image="images/annie-spratt-uz92LQEQioA-unsplash.jpg">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/linh-le-Ebwp2-6BG8E-unsplash.jpg" alt="Snake Plant">
+                    <h3>Snake Plant / Aloe</h3>
+                    <p class="product-price">₹3000.00</p>
+                    <button class="btn-outline add-to-cart" data-id="3" data-name="Snake Plant" data-price="3000"
+                        data-image="images/linh-le-Ebwp2-6BG8E-unsplash.jpg">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/shop11.jpg" alt="Succulent Collection">
+                    <h3>Succulent Collection</h3>
+                    <p class="product-price">₹3500.00</p>
+                    <button class="btn-outline add-to-cart" data-id="4" data-name="Succulent Collection"
+                        data-price="3500" data-image="images/shop11.jpg">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/shop22.jpg" alt="Potted Fern">
+                    <h3>Potted Fern</h3>
+                    <p class="product-price">₹4000.00</p>
+                    <button class="btn-outline add-to-cart" data-id="5" data-name="Potted Fern" data-price="4000"
+                        data-image="images/shop22.jpg">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/shop33.jpg" alt="Modern Cactus">
+                    <h3>Modern Cactus</h3>
+                    <p class="product-price">₹5000.00</p>
+                    <button class="btn-outline add-to-cart" data-id="6" data-name="Modern Cactus" data-price="5000"
+                        data-image="images/shop33.jpg">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/shop44.jpg" alt="Trailing Pothos">
+                    <h3>Trailing Pothos</h3>
+                    <p class="product-price">₹2500.00</p>
+                    <button class="btn-outline add-to-cart" data-id="7" data-name="Trailing Pothos" data-price="2500"
+                        data-image="images/shop44.jpg">Add to Cart</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Dynamic Services Section Below Shop -->
+        <section class="home-services"
+            style="padding: 5rem 5%; background-color: var(--grey-box); border-radius: var(--border-radius); margin: 2rem 5% 4rem;">
+            <h2 class="serif-text section-title"
+                style="text-align: center; font-size: 3rem; margin-bottom: 3rem; color: var(--green-dark);">Our Services
+            </h2>
+            <div class="grid-3">
+                <div class="card-item"
+                    style="background:#fff; padding: 2rem; border-radius: var(--border-radius); text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                    <img src="images/PLants22.webp" class="arch-img-sm" alt="Landscape Design"
+                        style="height:220px; margin-bottom: 1.5rem; object-fit: cover; width: 100%;">
+                    <h3 class="serif-text" style="color: var(--green-dark);">Landscape Design</h3>
+                    <p style="color: var(--text-light);">Complete outdoor transformations strategically tailored to your
+                        unique lifestyle.</p>
+                </div>
+                <div class="card-item"
+                    style="background:#fff; padding: 2rem; border-radius: var(--border-radius); text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                    <img src="images/kate-darmody-Y3sSlsS9zlI-unsplash.jpg" class="arch-img-sm" alt="Lawn Care"
+                        style="height:220px; margin-bottom: 1.5rem; object-fit: cover; width: 100%;">
+                    <h3 class="serif-text" style="color: var(--green-dark);">Lawn Care</h3>
+                    <p style="color: var(--text-light);">Routine maintenance ensuring lush, perfectly manicured grass
+                        across seasons.</p>
+                </div>
+                <div class="card-item"
+                    style="background:#fff; padding: 2rem; border-radius: var(--border-radius); text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                    <img src="images/shop22.jpg" class="arch-img-sm" alt="Hardscaping"
+                        style="height:220px; margin-bottom: 1.5rem; object-fit: cover; width: 100%;">
+                    <h3 class="serif-text" style="color: var(--green-dark);">Hardscaping</h3>
+                    <p style="color: var(--text-light);">Stone pathways, durable patios, and functional outdoor masonry.
+                    </p>
+                </div>
+            </div>
+            <div style="text-align:center; margin-top: 3.5rem;">
+                <a href="services.html" class="btn-solid" style="border-radius: 30px;">View Full Services</a>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer style="background-color: var(--green-dark); padding: 5rem 5% 2rem; color: #fff; margin-top: auto;">
+        <div class="page-container"
+            style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 3rem; margin-bottom: 4rem;">
+            <div>
+                <h3 class="serif-text" style="font-size: 2.2rem; margin-bottom: 1rem; color: #fff;">GardenGuds.</h3>
+                <p style="color: rgba(255,255,255,0.7); line-height: 1.6;">Beautiful landscapes, built with care.
+                    Elevating your outdoor living experience through dedicated craftsmanship.</p>
+            </div>
+            <div>
+                <h4 class="serif-text" style="font-size: 1.4rem; margin-bottom: 1.5rem; color: #fff;">Quick Links</h4>
+                <ul style="list-style:none; padding:0; display: flex; flex-direction: column; gap: 0.8rem;">
+                    <li><a href="index.html" style="color: rgba(255,255,255,0.8); transition: 0.3s;"
+                            onmouseover="this.style.color='#fff'"
+                            onmouseout="this.style.color='rgba(255,255,255,0.8)'">Home</a></li>
+                    <li><a href="about.html" style="color: rgba(255,255,255,0.8); transition: 0.3s;"
+                            onmouseover="this.style.color='#fff'"
+                            onmouseout="this.style.color='rgba(255,255,255,0.8)'">About Us</a></li>
+                    <li><a href="services.html" style="color: rgba(255,255,255,0.8); transition: 0.3s;"
+                            onmouseover="this.style.color='#fff'"
+                            onmouseout="this.style.color='rgba(255,255,255,0.8)'">Services</a></li>
+                    <li><a href="projects.html" style="color: rgba(255,255,255,0.8); transition: 0.3s;"
+                            onmouseover="this.style.color='#fff'"
+                            onmouseout="this.style.color='rgba(255,255,255,0.8)'">Projects</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="serif-text" style="font-size: 1.4rem; margin-bottom: 1.5rem; color: #fff;">Contact</h4>
+                <ul
+                    style="list-style:none; padding:0; display: flex; flex-direction: column; gap: 0.8rem; color: rgba(255,255,255,0.8);">
+                    <li style="display: flex; align-items: flex-start;"><i data-feather="map-pin"
+                            style="width:16px; margin-right: 8px; flex-shrink:0; margin-top:4px;"></i>
+                        <span>Address:<br> E-313, Industrial Area, Sector 75,<br> Sahibzada Ajit Singh Nagar, Punjab
+                            140307, India</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div
+            style="text-align: center; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; color: rgba(255,255,255,0.5); font-size: 0.95rem;">
+            &copy; 2026 GardenGuds. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>feather.replace();</script>
+    <script src="script.js"></script>
+</body>
+
+</html>
